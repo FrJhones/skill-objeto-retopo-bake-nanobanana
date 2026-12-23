@@ -1,0 +1,23 @@
+Task: paint a UV-space ALBEDO texture for a 3D model. Output one square 1:1 image whose layout is EXACTLY the layout of image 1.
+
+Images:
+- Image 1: region color map = the rigid UV layout. Each flat colored shape is one unwrapped piece of the surface. Its colors are only labels, never use them as paint.
+- Image 2: wireframe of the same layout. Red lines are the borders of the pieces.
+- Image 3: relief of the same layout: light = raised, dark = grooves. Use it to place every detail.
+- Image 4: the 3D model from four sides, grey and with the same label colors as image 1, so you can see where each piece belongs.
+- Image 5: original concept art. Use it ONLY for colors and materials. Do not copy its shapes, outlines, background or lighting.
+
+Subject: [SUBJECT]
+Paint by region (label color in image 1):
+[REGIONS]
+Where two label colors meet inside one piece, blend the materials gradually, with no hard line.
+
+Hard rules:
+- Do NOT move, resize, rotate, redraw, merge, add or remove any piece. Every border stays where it is in image 1.
+- Fill every piece completely, right up to its border, including the small ones. Outside the pieces: pure black.
+- Painted details must sit exactly on the forms of image 3. Inside each piece, growth runs from bottom to top: grain and fibers run lengthwise along the forms.
+- Neighboring pieces of the model were cut apart: all pieces of the same region must share the same hue, brightness and brush scale, so the cuts disappear on the model. Do not darken or outline the borders.
+- Albedo only: flat even light, no cast shadows, no highlights, no reflections, no light direction.
+- Do not draw a picture of the object. No text, grid, mesh lines, frames or watermarks.
+
+Style: [STYLE]
